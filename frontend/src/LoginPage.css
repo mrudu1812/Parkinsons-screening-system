@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+:root{font-family:"Plus Jakarta Sans",sans-serif;color:#191c1a;background:#f8faf5;font-synthesis:none}
+*{box-sizing:border-box}
+.cpd-auth-page{min-height:100vh;display:flex;flex-direction:column;background:#f8faf5}
+.cpd-auth-header{height:80px;padding:0 clamp(20px,5vw,64px);display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid #bfc9c080;background:#f8faf5}
+.cpd-brand{display:inline-flex;align-items:center;gap:11px;color:#191c1a;text-decoration:none;font:600 21px "Fraunces",serif}
+.cpd-brand-mark{width:36px;height:36px;border-radius:7px;display:grid;place-items:center;color:white;background:#00452a}
+.cpd-back-home{display:inline-flex;align-items:center;gap:8px;padding:10px 13px;border-radius:7px;color:#00452a;font-size:14px;font-weight:700;text-decoration:none}
+.cpd-back-home:hover{background:#f2f4ef}
+.cpd-auth-main{flex:1;display:flex;justify-content:center;align-items:center;padding:52px 20px 64px}
+.cpd-auth-container{width:100%;max-width:448px;display:flex;flex-direction:column;gap:24px}
+.cpd-auth-intro{text-align:center;display:flex;flex-direction:column;gap:9px}
+.cpd-auth-intro h1{margin:0;font:600 clamp(28px,4vw,36px)/1.2 "Fraunces",serif;letter-spacing:-.4px}
+.cpd-auth-intro p{margin:0;color:#404942;font-size:14px;line-height:1.7}
+.cpd-auth-card{display:flex;flex-direction:column;gap:24px;padding:30px;border-radius:12px;background:#fff;box-shadow:0 8px 24px -4px #191c1a0f,0 2px 6px -1px #191c1a0a}
+.cpd-auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:8px;background:#f2f4ef}
+.cpd-auth-tabs button{border:0;border-radius:6px;padding:11px 12px;color:#404942;background:transparent;font:700 13px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+.cpd-auth-tabs button.active{color:#00452a;background:white;box-shadow:0 1px 3px #191c1a12}
+.cpd-form{display:flex;flex-direction:column;gap:20px}.cpd-register-form{gap:16px}
+.cpd-field{display:flex;flex-direction:column;gap:8px}
+.cpd-field label{color:#191c1a;font-size:13px;font-weight:700}
+.cpd-field input{width:100%;min-width:0;border:1px solid #bfc9c0;border-radius:7px;padding:12px 13px;outline:none;color:#191c1a;background:white;font:14px "Plus Jakarta Sans",sans-serif}
+.cpd-field input::placeholder{color:#8a938b}.cpd-field input:focus{border-color:#00452a;box-shadow:0 0 0 2px #00452a20}
+.cpd-password-wrap{position:relative}.cpd-password-wrap input{padding-right:45px}
+.cpd-eye{position:absolute;top:0;right:0;height:100%;width:44px;display:grid;place-items:center;border:0;color:#707972;background:transparent;cursor:pointer}
+.cpd-eye:hover{color:#00452a}
+.cpd-form-row,.cpd-form-footer,.cpd-form-links{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cpd-checkbox{display:flex;align-items:flex-start;gap:9px;color:#59625b;font-size:12px;line-height:1.6;cursor:pointer}
+.cpd-checkbox input{width:16px;height:16px;margin:1px 0 0;accent-color:#00452a;flex:0 0 auto}.cpd-consent{padding-top:2px}
+.cpd-text-button{padding:0;border:0;color:#00452a;background:transparent;font:700 12px "Plus Jakarta Sans",sans-serif;cursor:pointer;text-align:left}
+.cpd-text-button:hover{text-decoration:underline}.cpd-text-button.muted{color:#59625b;font-weight:500}
+.cpd-primary-button{width:100%;min-height:46px;display:inline-flex;justify-content:center;align-items:center;border:0;border-radius:7px;padding:12px 18px;color:white;background:#00452a;font:700 14px "Plus Jakarta Sans",sans-serif;cursor:pointer;transition:background .15s ease}
+.cpd-primary-button:hover{background:#1b5e3f}
+.cpd-form-footer{padding-top:17px;border-top:1px solid #bfc9c080;color:#59625b;font-size:11px}
+.cpd-feedback{display:flex;align-items:flex-start;gap:10px;padding:13px;border-radius:7px;font-size:12px;line-height:1.6}
+.cpd-feedback.error{color:#93000a;background:#ffdad6}.cpd-feedback.success{color:#1b5e3f;background:#dbe5dc}
+.cpd-panel-heading{display:flex;flex-direction:column;gap:7px}
+.cpd-panel-heading h2,.cpd-verify-panel h2{margin:0;font:600 20px "Fraunces",serif}
+.cpd-panel-heading p,.cpd-verify-panel p{margin:0;color:#59625b;font-size:13px;line-height:1.7}
+.cpd-verify-panel{display:flex;flex-direction:column;align-items:center;gap:15px;text-align:center;padding:10px 0}
+.cpd-verify-icon{width:52px;height:52px;display:grid;place-items:center;border-radius:50%;color:#00452a;background:#dbe5dc}
+.cpd-verify-actions{width:100%;display:flex;flex-direction:column;gap:14px;padding-top:6px}.cpd-verify-actions .cpd-text-button{align-self:center}
+.cpd-medical-note{display:flex;align-items:flex-start;gap:11px;padding:15px;border-radius:9px;color:#78350f;background:#fef3c7;font-size:12px;line-height:1.65}
+.cpd-medical-note svg{flex:0 0 auto;margin-top:1px}
+@media(max-width:520px){.cpd-auth-header{height:68px;padding:0 17px}.cpd-back-home{font-size:12px;padding:8px 4px}.cpd-auth-main{align-items:flex-start;padding:38px 15px 42px}.cpd-auth-card{padding:22px 18px;gap:20px}.cpd-form-row{align-items:flex-start;flex-direction:column}.cpd-form-footer{align-items:flex-start}}
